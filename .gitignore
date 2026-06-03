@@ -1,0 +1,12 @@
+/bin/
+/.idea/
+/.vscode/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.DS_Store
+.env.local
